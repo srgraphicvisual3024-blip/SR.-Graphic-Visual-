@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SR. GRAPHIC VISUAL — Graphic & Print Design Studio | New Delhi</title>
+  <meta name="description" content="Logos, Print Banners & Product Catalogues designed to sell. Print-ready CMYK & Vector graphic design studio in New Delhi, India." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#FAFAFA',
+            charcoal: '#111111',
+            surface: '#F2F2EF',
+            vermilion: '#D94E28',
+            vermilionDark: '#B83D1B',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAFAFA;
+      color: #111111;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Hide scrollbar for horizontal filter strip on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Subtle card hover & modal transitions */
+    .portfolio-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-3px);
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="bg-canvas text-charcoal antialiased selection:bg-vermilion selection:text-white">
+
+  <!-- ==================== 1. STICKY NAVIGATION (68px) ==================== -->
+  <header class="sticky top-0 z-40 h-[68px] bg-canvas/95 backdrop-blur-md border-b border-black/8">
+    <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <!-- Brand Wordmark -->
+      <a href="#" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-charcoal text-white flex items-center justify-center font-heading font-extrabold text-sm tracking-tight group-hover:bg-vermilion transition-colors">
+          SR
+        </span>
+        <span id="navBrandName" class="font-heading font-extrabold text-sm sm:text-base tracking-tight text-charcoal">
+          SR. GRAPHIC VISUAL
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-neutral-600">
+        <a href="#portfolio" class="hover:text-charcoal transition-colors">Portfolio</a>
+        <a href="#spotlight" class="hover:text-charcoal transition-colors">Spotlight</a>
+        <a href="#services" class="hover:text-charcoal transition-colors">Services</a>
+        <a href="#contact" class="hover:text-charcoal transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button
+          id="openEditInfoBtn"
+          type="button"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-neutral-600 hover:text-charcoal bg-neutral-100 hover:bg-neutral-200/80 rounded-lg transition-colors"
+          title="Customize studio contact info"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 3.487a2.25 2.25 0 113.182 3.182L7.5 19.213 3 21l1.787-4.5L16.862 3.487z"/>
+          </svg>
+          Edit Info
+        </button>
+
+        <a
+          id="navWhatsappBtn"
+          href="#contact"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 bg-vermilion hover:bg-vermilionDark text-white text-xs sm:text-sm font-semibold rounded-lg shadow-sm transition-colors"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.92 11.92 0 005.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41zm-8.46 18.34h-.01a9.9 9.9 0 01-5.05-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.89 9.89 0 01-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 012.9 7.01c0 5.47-4.45 9.92-9.93 9.92zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>WhatsApp Quote</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="md:hidden p-2 rounded-lg text-charcoal hover:bg-neutral-200/70 transition-colors"
+          aria-label="Toggle Menu"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-canvas border-b border-black/10 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#portfolio" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-neutral-100">Portfolio</a>
+      <a href="#spotlight" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-neutral-100">Brand Spotlight</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-neutral-100">Services & Rates</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-neutral-100">Contact & Quote</a>
+      <button
+        id="mobileEditInfoBtn"
+        type="button"
+        class="w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-vermilion hover:bg-vermilion/5"
+      >
+        Edit Studio Info
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO BANNER (SPLIT 2-COLUMN) ==================== -->
+  <section class="relative overflow-hidden py-12 sm:py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Copy & Dual CTAs -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-black/8 text-xs font-semibold tracking-wider uppercase text-neutral-700">
+            <span class="w-2 h-2 rounded-full bg-vermilion"></span>
+            <span id="heroCityBadge">NEW DELHI</span> • GRAPHIC & PRINT STUDIO
+          </div>
+
+          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-[54px] leading-[1.08] tracking-tight text-charcoal">
+            Logos, Print Banners &amp; Product Catalogues <span class="text-vermilion">Designed to Sell.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-neutral-600 leading-relaxed max-w-xl">
+            Clean, high-impact visual design engineered for both screen and press. Every deliverable ships with crisp vector masters and 300 DPI CMYK print-ready files—zero guesswork at the print shop.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a
+              href="#portfolio"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-charcoal hover:bg-neutral-800 text-white font-semibold text-sm transition-colors shadow-sm"
+            >
+              Explore Portfolio
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-surface text-charcoal border border-black/15 font-semibold text-sm transition-colors"
+            >
+              Get Free Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Layered 3-Piece CSS/SVG Showcase Composition -->
+        <div class="lg:col-span-6">
+          <div class="relative mx-auto max-w-xl lg:max-w-none bg-surface rounded-3xl p-5 sm:p-7 border border-black/8 shadow-sm">
+            <!-- Subtle dot pattern -->
+            <div class="grid grid-cols-12 gap-4 items-center">
+
+              <!-- Piece 1: 16:9 Framed Print Banner Mockup (Top Wide) -->
+              <div class="col-span-12 bg-charcoal rounded-2xl p-4 sm:p-5 shadow-md border border-black/10 relative overflow-hidden">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-[10px] font-semibold uppercase tracking-widest text-neutral-400">16:9 Storefront Banner</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 text-[10px] font-medium text-neutral-200">CMYK • 300 DPI</span>
+                </div>
+                <div class="aspect-[16/7] rounded-xl bg-gradient-to-r from-[#1A1A1A] via-[#242424] to-[#141414] border border-white/10 p-4 sm:p-5 flex items-center justify-between relative overflow-hidden">
+                  <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-vermilion/20 blur-xl"></div>
+                  <div class="z-10 space-y-1">
+                    <div class="text-[10px] font-bold tracking-[0.2em] text-vermilion uppercase">Grand Opening • Autumn Collection</div>
+                    <div class="font-heading font-extrabold text-lg sm:text-2xl text-white leading-tight">MONARCH BREW CO.</div>
+                    <div class="text-[11px] text-neutral-300">Single-Origin Roastery &amp; Artisanal Café</div>
+                  </div>
+                  <div class="z-10 hidden sm:flex flex-col items-end">
+                    <span class="px-3 py-1 rounded-full bg-vermilion text-white text-[11px] font-bold">FLAT 20% OFF</span>
+                    <span class="text-[10px] text-neutral-400 mt-1">Connaught Place, New Delhi</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Piece 2: 1:1 Logo Badge (Bottom Left) -->
+              <div class="col-span-5 bg-white rounded-2xl p-4 sm:p-5 shadow-md border border-black/8 flex flex-col justify-between aspect-square">
+                <div class="flex items-center justify-between">
+                  <span class="text-[10px] font-semibold uppercase tracking-wider text-neutral-400">1:1 Logo</span>
+                  <span class="w-2 h-2 rounded-full bg-vermilion"></span>
+                </div>
+                <div class="flex items-center justify-center my-auto py-2">
+                  <svg class="w-16 h-16 sm:w-20 sm:h-20" viewBox="0 0 100 100" fill="none">
+                    <rect x="8" y="8" width="84" height="84" rx="20" fill="#111111"/>
+                    <path d="M30 68V34L50 52L70 34V68" stroke="#FAFAFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="50" cy="27" r="4.5" fill="#D94E28"/>
+                  </svg>
+                </div>
+                <div class="text-center">
+                  <div class="font-heading font-bold text-xs text-charcoal">Monarch Mark</div>
+                  <div class="text-[10px] text-neutral-500">Vector AI / SVG</div>
+                </div>
+              </div>
+
+              <!-- Piece 3: 4:3 Open Product Catalogue Spread (Bottom Right) -->
+              <div class="col-span-7 bg-white rounded-2xl p-4 sm:p-5 shadow-md border border-black/8 flex flex-col justify-between h-full">
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-[10px] font-semibold uppercase tracking-wider text-neutral-400">4:3 Catalogue Spread</span>
+                  <span class="text-[10px] font-semibold text-vermilion">16 Pages • A4</span>
+                </div>
+                <!-- Open Book Mockup -->
+                <div class="grid grid-cols-2 gap-1 bg-neutral-200/70 p-1.5 rounded-xl flex-1 items-stretch">
+                  <!-- Left Page (Cover) -->
+                  <div class="bg-charcoal rounded-lg p-3 flex flex-col justify-between text-white">
+                    <div class="text-[8px] uppercase tracking-widest text-vermilion font-bold">2026 Lookbook</div>
+                    <div class="my-2">
+                      <div class="w-8 h-8 rounded-full border-2 border-white/30 flex items-center justify-center mb-1.5">
+                        <div class="w-3 h-3 rounded-full bg-vermilion"></div>
+                      </div>
+                      <div class="font-heading font-bold text-xs leading-tight">Roast &amp; Brew Catalogue</div>
+                    </div>
+                    <div class="text-[8px] text-neutral-400">Wholesale &amp; Retail</div>
+                  </div>
+                  <!-- Right Page (Interior Product Grid) -->
+                  <div class="bg-canvas rounded-lg p-2.5 flex flex-col justify-between border border-black/5">
+                    <div class="text-[8px] font-bold uppercase tracking-wider text-charcoal mb-1">Signature Blends</div>
+                    <div class="grid grid-cols-2 gap-1.5 flex-1">
+                      <div class="bg-surface rounded p-1.5 flex flex-col justify-between">
+                        <div class="h-5 rounded bg-neutral-300/80 mb-1"></div>
+                        <div class="h-1.5 w-3/4 bg-charcoal/70 rounded"></div>
+                        <div class="text-[7px] font-bold text-vermilion mt-0.5">₹650</div>
+                      </div>
+                      <div class="bg-surface rounded p-1.5 flex flex-col justify-between">
+                        <div class="h-5 rounded bg-neutral-300/80 mb-1"></div>
+                        <div class="h-1.5 w-3/4 bg-charcoal/70 rounded"></div>
+                        <div class="text-[7px] font-bold text-vermilion mt-0.5">₹890</div>
+                      </div>
+                      <div class="bg-surface rounded p-1.5 flex flex-col justify-between">
+                        <div class="h-5 rounded bg-neutral-300/80 mb-1"></div>
+                        <div class="h-1.5 w-3/4 bg-charcoal/70 rounded"></div>
+                        <div class="text-[7px] font-bold text-vermilion mt-0.5">₹520</div>
+                      </div>
+                      <div class="bg-surface rounded p-1.5 flex flex-col justify-between">
+                        <div class="h-5 rounded bg-neutral-300/80 mb-1"></div>
+                        <div class="h-1.5 w-3/4 bg-charcoal/70 rounded"></div>
+                        <div class="text-[7px] font-bold text-vermilion mt-0.5">₹740</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. QUICK CREDIBILITY STRIP ==================== -->
+  <section class="border-y border-black/8 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 text-center lg:text-left">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3">
+          <span class="font-heading font-extrabold text-2xl sm:text-3xl text-charcoal">500+</span>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600 leading-tight">Projects<br class="hidden lg:inline"/> Delivered</span>
+        </div>
+        <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3">
+          <span class="font-heading font-extrabold text-2xl sm:text-3xl text-charcoal">300 DPI</span>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600 leading-tight">CMYK &amp;<br class="hidden lg:inline"/> Vector</span>
+        </div>
+        <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3">
+          <span class="font-heading font-extrabold text-2xl sm:text-3xl text-charcoal">24–48 Hr</span>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600 leading-tight">Fast<br class="hidden lg:inline"/> Turnaround</span>
+        </div>
+        <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3">
+          <span class="font-heading font-extrabold text-2xl sm:text-3xl text-vermilion">100%</span>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600 leading-tight">Print-Ready<br class="hidden lg:inline"/> Files</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. FILTERABLE PORTFOLIO GRID ==================== -->
+  <section id="portfolio" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-vermilion">Selected Work</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-charcoal mt-1">
+            Crafted for Brand &amp; Print Impact
+          </h2>
+        </div>
+        <p class="text-sm text-neutral-600 max-w-md">
+          Click any project to inspect dimensions, color profiles, and file formats—or request a similar design directly on WhatsApp.
+        </p>
+      </div>
+
+      <!-- Sticky Filter Bar -->
+      <div class="sticky top-[68px] z-30 bg-canvas/95 backdrop-blur-md py-3.5 mb-8 border-b border-black/8 flex items-center justify-between gap-3">
+        <div id="filterTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
+          <button data-filter="all" class="filter-tab active shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-charcoal text-white transition-colors">
+            All
+          </button>
+          <button data-filter="logos" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-surface text-neutral-700 hover:bg-neutral-200/80 transition-colors">
+            Logos
+          </button>
+          <button data-filter="banners" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-surface text-neutral-700 hover:bg-neutral-200/80 transition-colors">
+            Print Banners
+          </button>
+          <button data-filter="catalogues" class="filter-tab shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-surface text-neutral-700 hover:bg-neutral-200/80 transition-colors">
+            Product Catalogues
+          </button>
+        </div>
+
+        <button
+          id="openAddProjectBtn"
+          type="button"
+          class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold border border-charcoal/20 bg-white hover:bg-charcoal hover:text-white text-charcoal transition-colors"
+        >
+          <span>+ Add Project</span>
+        </button>
+      </div>
+
+      <!-- Dynamic Portfolio Container -->
+      <div id="portfolioContainer" class="space-y-14">
+        <!-- Rendered by JavaScript to respect format-specific geometry -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 5. FULL-BLEED BRAND SPOTLIGHT ==================== -->
+  <section id="spotlight" class="bg-charcoal text-white py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-vermilion mb-2">
+            End-to-End Brand Rollout
+          </span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight">
+            From Mark to Retail Floor
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-3 leading-relaxed">
+            Consistency builds authority. See how one cohesive visual language for <strong class="text-white">Monarch Brew Co.</strong> scales effortlessly from a clean vector logo to a 10-foot storefront fascia and a 16-page wholesale catalogue.
+          </p>
+        </div>
+        <a
+          href="#contact"
+          class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-vermilion hover:bg-vermilionDark text-white text-sm font-semibold transition-colors w-fit"
+        >
+          Launch Your Brand Rollout
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- 3 Connected Stages -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 relative">
+
+        <!-- Stage 01: Logo Identity -->
+        <div class="bg-[#181818] border border-white/10 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-bold text-vermilion tracking-widest uppercase">01. Logo Identity</span>
+              <span class="text-[11px] text-neutral-400">AI • SVG • EPS</span>
+            </div>
+            <div class="aspect-[4/3] rounded-xl bg-[#111111] border border-white/8 flex flex-col items-center justify-center p-6 mb-5">
+              <svg class="w-20 h-20 mb-3" viewBox="0 0 100 100" fill="none">
+                <rect x="6" y="6" width="88" height="88" rx="22" stroke="#FAFAFA" stroke-width="3"/>
+                <path d="M28 68V34L50 52L72 34V68" stroke="#FAFAFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="50" cy="26" r="5" fill="#D94E28"/>
+              </svg>
+              <div class="font-heading font-bold text-sm tracking-[0.2em] text-white">MONARCH BREW</div>
+              <div class="flex items-center gap-2 mt-3">
+                <span class="w-4 h-4 rounded-full bg-[#111111] border border-white/30" title="#111111"></span>
+                <span class="w-4 h-4 rounded-full bg-[#D94E28]" title="#D94E28"></span>
+                <span class="w-4 h-4 rounded-full bg-[#F2F2EF]" title="#F2F2EF"></span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-lg text-white">Primary Mark &amp; Palette</h3>
+            <p class="text-xs sm:text-sm text-neutral-400 mt-1.5 leading-relaxed">
+              Scalable geometric monogram engineered for embossing, signage, packaging, and digital avatars.
+            </p>
+          </div>
+        </div>
+
+        <!-- Stage 02: Storefront Banner -->
+        <div class="bg-[#181818] border border-white/10 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-bold text-vermilion tracking-widest uppercase">02. Storefront Banner</span>
+              <span class="text-[11px] text-neutral-400">10×3 ft • CMYK</span>
+            </div>
+            <div class="aspect-[4/3] rounded-xl bg-[#111111] border border-white/8 flex flex-col items-center justify-center p-5 mb-5">
+              <!-- Architectural Frame -->
+              <div class="w-full rounded-lg bg-gradient-to-br from-[#232323] to-[#141414] border-2 border-neutral-700 p-4 shadow-xl">
+                <div class="flex items-center justify-between border-b border-white/10 pb-2 mb-2.5">
+                  <span class="text-[9px] font-bold tracking-widest text-vermilion uppercase">Artisanal Coffee House</span>
+                  <span class="text-[9px] text-neutral-400">EST. 2026</span>
+                </div>
+                <div class="font-heading font-extrabold text-xl text-white tracking-tight">MONARCH BREW CO.</div>
+                <div class="text-[10px] text-neutral-300 mt-1">Freshly Roasted Beans • Pour-Over Bar</div>
+                <div class="mt-3 flex items-center justify-between">
+                  <span class="px-2.5 py-0.5 rounded bg-vermilion text-[9px] font-bold text-white">OPEN NOW</span>
+                  <span class="text-[9px] text-neutral-400">New Delhi Flagship</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-lg text-white">Large-Format Retail Signage</h3>
+            <p class="text-xs sm:text-sm text-neutral-400 mt-1.5 leading-relaxed">
+              High-contrast outdoor flex and backlit fascia layout designed for instant street-level legibility.
+            </p>
+          </div>
+        </div>
+
+        <!-- Stage 03: 16-Page Product Catalogue -->
+        <div class="bg-[#181818] border border-white/10 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-bold text-vermilion tracking-widest uppercase">03. 16-Page Catalogue</span>
+              <span class="text-[11px] text-neutral-400">A4 • Matte Art</span>
+            </div>
+            <div class="aspect-[4/3] rounded-xl bg-[#111111] border border-white/8 flex items-center justify-center p-5 mb-5">
+              <div class="w-full grid grid-cols-2 gap-1.5 bg-neutral-800 p-1.5 rounded-lg shadow-xl">
+                <div class="bg-[#1E1E1E] rounded p-3 flex flex-col justify-between">
+                  <span class="text-[8px] font-bold text-vermilion uppercase">Wholesale Menu</span>
+                  <div class="font-heading font-bold text-xs text-white my-3">Roast &amp; Equipment Guide</div>
+                  <span class="text-[8px] text-neutral-400">16 Pages • Print + PDF</span>
+                </div>
+                <div class="bg-[#FAFAFA] rounded p-2.5 text-charcoal flex flex-col justify-between">
+                  <div class="text-[8px] font-bold uppercase border-b border-black/10 pb-1">Pricing Grid</div>
+                  <div class="space-y-1.5 my-2">
+                    <div class="flex justify-between text-[8px]"><span>House Espresso</span><span class="font-bold text-vermilion">₹650</span></div>
+                    <div class="flex justify-between text-[8px]"><span>Coorg Peaberry</span><span class="font-bold text-vermilion">₹790</span></div>
+                    <div class="flex justify-between text-[8px]"><span>Cold Brew Pack</span><span class="font-bold text-vermilion">₹540</span></div>
+                  </div>
+                  <div class="text-[7px] text-neutral-500">Bulk MOQ Available</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-lg text-white">Print &amp; WhatsApp Catalogue</h3>
+            <p class="text-xs sm:text-sm text-neutral-400 mt-1.5 leading-relaxed">
+              Structured product grids and clean pricing tables delivered in both press-ready CMYK and compressed WhatsApp PDF.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. SERVICES & PRINT SPECS ==================== -->
+  <section id="services" class="py-20 sm:py-24 bg-canvas">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-vermilion">Transparent Pricing</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-charcoal mt-1">
+          Services &amp; Print-Ready Deliverables
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-600 mt-2">
+          Clear starting rates in Indian Rupees (₹) with full commercial ownership and printer-verified source files.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+
+        <!-- Service Card 1 -->
+        <div class="bg-white rounded-2xl p-7 border border-black/8 shadow-sm flex flex-col justify-between hover:border-charcoal/30 transition-colors">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-charcoal mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-charcoal">Brand Identity &amp; Stationery</h3>
+            <div class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-xs font-medium text-neutral-500">Starting</span>
+              <span class="font-heading font-extrabold text-3xl text-charcoal">₹1,499</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-neutral-600">
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Custom Logo &amp; Brand Mark Concepts
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Visiting Cards &amp; Letterheads
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Monochrome &amp; Color Palette Guide
+              </li>
+            </ul>
+          </div>
+          <div class="mt-7 pt-5 border-t border-black/8">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-neutral-400 mb-2">Source Formats Included</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">AI</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">CDR</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">SVG</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">PDF</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">PNG</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="bg-white rounded-2xl p-7 border-2 border-charcoal shadow-md flex flex-col justify-between relative">
+          <span class="absolute -top-3 right-6 px-3 py-0.5 rounded-full bg-vermilion text-white text-[11px] font-bold uppercase tracking-wider">
+            Most Requested
+          </span>
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-vermilion/10 flex items-center justify-center text-vermilion mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1zm4 14h8"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-charcoal">Large-Format Print &amp; Ads</h3>
+            <div class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-xs font-medium text-neutral-500">Starting</span>
+              <span class="font-heading font-extrabold text-3xl text-charcoal">₹999</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-neutral-600">
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Storefront Flex &amp; Vinyl Print Banners
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Roll-Up Standees &amp; Event Backdrops
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Social Media &amp; Newspaper Print Ads
+              </li>
+            </ul>
+          </div>
+          <div class="mt-7 pt-5 border-t border-black/8">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-neutral-400 mb-2">Source Formats Included</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">Print-Ready CMYK PDF</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">TIFF (300 DPI)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="bg-white rounded-2xl p-7 border border-black/8 shadow-sm flex flex-col justify-between hover:border-charcoal/30 transition-colors">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-surface flex items-center justify-center text-charcoal mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-charcoal">Catalogues &amp; Custom Print</h3>
+            <div class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-xs font-medium text-neutral-500">Starting</span>
+              <span class="font-heading font-extrabold text-3xl text-charcoal">₹2,499</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-neutral-600">
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Multi-Page Product Catalogues &amp; Lookbooks
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Restaurant Menu Cards &amp; Brochures
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-vermilion font-bold">✓</span> Custom Corporate &amp; Event Invitation Cards
+              </li>
+            </ul>
+          </div>
+          <div class="mt-7 pt-5 border-t border-black/8">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-neutral-400 mb-2">Source Formats Included</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">Press-Ready PDF</span>
+              <span class="px-2.5 py-1 rounded-md bg-surface text-xs font-semibold text-charcoal">Digital WhatsApp PDF</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. DIRECT INQUIRY FOOTER ==================== -->
+  <footer id="contact" class="bg-charcoal text-white pt-16 sm:pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
+
+        <!-- Left Column: Studio Contact Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-vermilion">Start a Project</span>
+            <h2 class="font-heading font-extrabold text-3xl sm:text-4xl mt-1">
+              Let’s Design Your Next Print or Brand Asset.
+            </h2>
+            <p class="text-sm text-neutral-400 mt-3 leading-relaxed">
+              Share your requirements directly on WhatsApp for a fast turnaround estimate and print-spec consultation.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-2 text-sm">
+            <div class="flex items-start gap-3">
+              <span class="w-9 h-9 rounded-lg bg-white/8 flex items-center justify-center shrink-0 text-vermilion">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="text-xs text-neutral-400">Studio Location</div>
+                <div id="footerCity" class="font-medium text-white">New Delhi, India</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-9 h-9 rounded-lg bg-white/8 flex items-center justify-center shrink-0 text-vermilion">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="text-xs text-neutral-400">Phone / WhatsApp</div>
+                <div class="font-medium text-white flex flex-wrap gap-x-3 gap-y-1">
+                  <a id="footerPhone1" href="tel:+918178003128" class="hover:text-vermilion transition-colors">+91 81780 03128</a>
+                  <span class="text-neutral-600">•</span>
+                  <a id="footerPhone2" href="tel:+918375863988" class="hover:text-vermilion transition-colors">+91 83758 63988</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-9 h-9 rounded-lg bg-white/8 flex items-center justify-center shrink-0 text-vermilion">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="text-xs text-neutral-400">Email</div>
+                <a id="footerEmail" href="mailto:sr.graphicvisual3024@gmail.com" class="font-medium text-white hover:text-vermilion transition-colors break-all">
+                  sr.graphicvisual3024@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Quick Quote Builder -->
+        <div class="lg:col-span-7">
+          <div class="bg-[#191919] border border-white/10 rounded-2xl p-6 sm:p-8">
+            <h3 class="font-heading font-bold text-xl text-white mb-1">Quick Quote Builder</h3>
+            <p class="text-xs text-neutral-400 mb-5">Select one or more services to generate a pre-filled WhatsApp inquiry.</p>
+
+            <!-- Selectable Project Type Pills -->
+            <div class="mb-5">
+              <label class="block text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-2.5">
+                What do you need designed?
+              </label>
+              <div id="quotePills" class="flex flex-wrap gap-2">
+                <button type="button" data-service="Logo" class="quote-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-vermilion bg-vermilion text-white transition-colors">
+                  Logo
+                </button>
+                <button type="button" data-service="Print Banner" class="quote-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/15 bg-white/5 text-neutral-200 hover:border-white/40 transition-colors">
+                  Print Banner
+                </button>
+                <button type="button" data-service="Product Catalogue" class="quote-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/15 bg-white/5 text-neutral-200 hover:border-white/40 transition-colors">
+                  Product Catalogue
+                </button>
+                <button type="button" data-service="Business Cards" class="quote-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/15 bg-white/5 text-neutral-200 hover:border-white/40 transition-colors">
+                  Business Cards
+                </button>
+                <button type="button" data-service="Menu / Invite" class="quote-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/15 bg-white/5 text-neutral-200 hover:border-white/40 transition-colors">
+                  Menu / Invite
+                </button>
+              </div>
+            </div>
+
+            <!-- Optional Project Note -->
+            <div class="mb-6">
+              <label for="quoteNote" class="block text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-2">
+                Project Note (Optional)
+              </label>
+              <textarea
+                id="quoteNote"
+                rows="3"
+                placeholder="e.g., 16-page A4 catalogue for menswear, or 6x3 ft shop banner needed by Friday..."
+                class="w-full rounded-xl bg-[#111111] border border-white/15 px-4 py-3 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-vermilion transition-colors"
+              ></textarea>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button
+                id="sendWhatsappQuoteBtn"
+                type="button"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-vermilion hover:bg-vermilionDark text-white font-semibold text-sm transition-colors shadow-sm"
+              >
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.92 11.92 0 005.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41z"/>
+                </svg>
+                Send on WhatsApp
+              </button>
+              <button
+                id="copyInquiryBtn"
+                type="button"
+                class="sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition-colors"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                </svg>
+                Copy Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <div>© <span id="currentYear"></span> <span id="footerCopyrightBrand">SR. GRAPHIC VISUAL</span>. All rights reserved.</div>
+        <div>Print-Ready CMYK &amp; Vector Design Studio • New Delhi</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL (PORTFOLIO PREVIEW) ==================== -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 modal-backdrop">
+    <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-black/10 max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-black/8">
+        <div>
+          <span id="lbCategory" class="text-[11px] font-bold uppercase tracking-widest text-vermilion">Category</span>
+          <h3 id="lbTitle" class="font-heading font-bold text-lg text-charcoal">Project Title</h3>
+        </div>
+        <button id="closeLightboxBtn" type="button" class="p-2 rounded-lg hover:bg-neutral-100 text-neutral-600 transition-colors" aria-label="Close">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-5">
+        <!-- Expanded Artwork Preview -->
+        <div id="lbVisual" class="rounded-xl overflow-hidden bg-surface border border-black/8 flex items-center justify-center min-h-[240px]"></div>
+
+        <!-- Production Specs Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-surface rounded-xl p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-neutral-500">Industry</div>
+            <div id="lbIndustry" class="text-xs sm:text-sm font-semibold text-charcoal mt-0.5">—</div>
+          </div>
+          <div class="bg-surface rounded-xl p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-neutral-500">Dimensions</div>
+            <div id="lbDimensions" class="text-xs sm:text-sm font-semibold text-charcoal mt-0.5">—</div>
+          </div>
+          <div class="bg-surface rounded-xl p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-neutral-500">Color Profile</div>
+            <div id="lbColor" class="text-xs sm:text-sm font-semibold text-charcoal mt-0.5">—</div>
+          </div>
+          <div class="bg-surface rounded-xl p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-neutral-500">File Formats</div>
+            <div id="lbFormats" class="text-xs sm:text-sm font-semibold text-charcoal mt-0.5">—</div>
+          </div>
+        </div>
+
+        <p id="lbDescription" class="text-sm text-neutral-600 leading-relaxed"></p>
+      </div>
+
+      <div class="px-5 py-4 bg-surface/60 border-t border-black/8 flex flex-wrap items-center justify-between gap-3">
+        <button id="lbDeleteBtn" type="button" class="hidden text-xs font-semibold text-red-600 hover:text-red-700 px-3 py-2 rounded-lg hover:bg-red-50 transition-colors">
+          Delete Custom Project
+        </button>
+        <a
+          id="lbWhatsappBtn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="ml-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-vermilion hover:bg-vermilionDark text-white text-sm font-semibold transition-colors"
+        >
+          Request a Similar Design on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== EDIT STUDIO INFO MODAL ==================== -->
+  <div id="editInfoModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 modal-backdrop">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-black/10">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-black/8">
+        <h3 class="font-heading font-bold text-lg text-charcoal">Customize Studio Info</h3>
+        <button id="closeEditInfoBtn" type="button" class="p-2 rounded-lg hover:bg-neutral-100 text-neutral-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <form id="editInfoForm" class="p-5 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Business Name</label>
+          <input id="inputBrandName" type="text" required class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Primary WhatsApp Number (with country code)</label>
+          <input id="inputWhatsapp" type="text" required placeholder="+91 81780 03128" class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Email Address</label>
+          <input id="inputEmail" type="email" required class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">City / Location</label>
+          <input id="inputCity" type="text" required class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" id="resetInfoBtn" class="px-4 py-2.5 rounded-xl text-xs font-semibold text-neutral-600 hover:bg-neutral-100">Reset Default</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-charcoal hover:bg-vermilion text-white text-xs font-semibold transition-colors">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== ADD CUSTOM PROJECT MODAL ==================== -->
+  <div id="addProjectModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 modal-backdrop">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-black/10 max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-black/8">
+        <h3 class="font-heading font-bold text-lg text-charcoal">Add Custom Project</h3>
+        <button id="closeAddProjectBtn" type="button" class="p-2 rounded-lg hover:bg-neutral-100 text-neutral-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <form id="addProjectForm" class="p-5 space-y-4 overflow-y-auto">
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Project Title</label>
+          <input id="projTitle" type="text" required placeholder="e.g., Spice Route Restaurant Logo" class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-neutral-600 mb-1">Category</label>
+            <select id="projCategory" class="w-full rounded-xl border border-black/15 px-3 py-2.5 text-sm focus:outline-none focus:border-vermilion bg-white">
+              <option value="logos">Logos</option>
+              <option value="banners">Print Banners</option>
+              <option value="catalogues">Product Catalogues</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-neutral-600 mb-1">Industry</label>
+            <input id="projIndustry" type="text" required placeholder="e.g., Food & Bev" class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Spec Tag (Dimensions / Print Spec)</label>
+          <input id="projSpec" type="text" required placeholder="e.g., 6×3 ft Flex • CMYK 300 DPI" class="w-full rounded-xl border border-black/15 px-3.5 py-2.5 text-sm focus:outline-none focus:border-vermilion" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-neutral-600 mb-1">Upload Artwork Image (JPG/PNG/SVG)</label>
+          <input id="projImage" type="file" accept="image/*" required class="w-full text-xs text-neutral-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-surface file:text-charcoal hover:file:bg-neutral-200" />
+          <p class="text-[11px] text-neutral-400 mt-1">Saved locally in your browser (recommended under 1 MB).</p>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="submit" class="w-full py-3 rounded-xl bg-vermilion hover:bg-vermilionDark text-white text-sm font-semibold transition-colors">
+            Publish to Portfolio
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-charcoal text-white text-xs sm:text-sm font-medium shadow-xl border border-white/10">
+    <span class="w-2 h-2 rounded-full bg-vermilion"></span>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    (function () {
+      // ---------- Default Studio Info ----------
+      const DEFAULT_INFO = {
+        brandName: 'SR. GRAPHIC VISUAL',
+        whatsapp: '+91 81780 03128',
+        phone2: '+91 83758 63988',
+        email: 'sr.graphicvisual3024@gmail.com',
+        city: 'New Delhi, India',
+      };
+
+      const STORAGE_INFO_KEY = 'sr_gv_studio_info_v1';
+      const STORAGE_PROJECTS_KEY = 'sr_gv_custom_projects_v1';
+
+      // ---------- Built-in Portfolio Projects (Crisp Inline SVG/CSS Mockups) ----------
+      const BUILTIN_PROJECTS = [
+        // --- LOGOS (1:1 Square Tiles, >=35% breathing room) ---
+        {
+          id: 'logo-monarch',
+          category: 'logos',
+          title: 'Monarch Brew Co.',
+          industry: 'Artisanal Coffee',
+          theme: 'dark',
+          specTag: 'Vector Master • AI / SVG',
+          dimensions: 'Scalable Vector (1:1)',
+          colorProfile: 'CMYK + Pantone + RGB',
+          formats: 'AI, CDR, SVG, PDF, PNG',
+          description: 'Geometric monogram logo crafted for a flagship specialty roastery. Engineered for crisp reproduction on kraft bags, cup sleeves, and illuminated signage.',
+          renderVisual: () => `
+            <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none">
+              <rect x="10" y="10" width="100" height="100" rx="24" stroke="#FAFAFA" stroke-width="3.5"/>
+              <path d="M34 82V42L60 64L86 42V82" stroke="#FAFAFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="60" cy="32" r="5.5" fill="#D94E28"/>
+            </svg>`
+        },
+        {
+          id: 'logo-aura',
+          category: 'logos',
+          title: 'Aura Wellness',
+          industry: 'Holistic Spa & Skincare',
+          theme: 'light',
+          specTag: 'Minimal Emblem • Vector',
+          dimensions: 'Scalable Vector (1:1)',
+          colorProfile: 'CMYK + Foil Stamp Ready',
+          formats: 'AI, SVG, PDF, PNG',
+          description: 'Botanical lotus-arc emblem designed with balanced negative space for luxury skincare packaging, embossing, and spa stationery.',
+          renderVisual: () => `
+            <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="44" stroke="#111111" stroke-width="2.5"/>
+              <path d="M60 28C48 44 48 64 60 80C72 64 72 44 60 28Z" fill="#111111"/>
+              <path d="M60 80C44 74 34 62 32 48C44 52 54 62 60 80Z" fill="#D94E28" fill-opacity="0.9"/>
+              <path d="M60 80C76 74 86 62 88 48C76 52 66 62 60 80Z" fill="#D94E28" fill-opacity="0.9"/>
+            </svg>`
+        },
+        {
+          id: 'logo-apex',
+          category: 'logos',
+          title: 'Apex Menswear',
+          industry: 'Apparel & Tailoring',
+          theme: 'light',
+          specTag: 'Woven Label Ready • Vector',
+          dimensions: 'Scalable Vector (1:1)',
+          colorProfile: 'CMYK + Monochrome',
+          formats: 'AI, CDR, SVG, PNG',
+          description: 'Sharp architectural A-crest built for woven garment neck labels, hang tags, and retail shopping bags.',
+          renderVisual: () => `
+            <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none">
+              <polygon points="60,18 98,94 82,94 60,48 38,94 22,94" fill="#111111"/>
+              <rect x="44" y="72" width="32" height="8" fill="#D94E28"/>
+            </svg>`
+        },
+        {
+          id: 'logo-vertex',
+          category: 'logos',
+          title: 'Vertex Realty',
+          industry: 'Real Estate & Architecture',
+          theme: 'dark',
+          specTag: 'Corporate Identity • Vector',
+          dimensions: 'Scalable Vector (1:1)',
+          colorProfile: 'CMYK + RGB',
+          formats: 'AI, CDR, EPS, PDF, PNG',
+          description: 'Isometric structural V-mark communicating stability and modern skyline development for site hoardings and corporate brochures.',
+          renderVisual: () => `
+            <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none">
+              <path d="M24 30L60 94L96 30H78L60 64L42 30H24Z" fill="#FAFAFA"/>
+              <polygon points="60,22 72,42 48,42" fill="#D94E28"/>
+            </svg>`
+        },
+
+        // --- PRINT BANNERS & STANDEES (16:9 Wide & 2:3 Standee) ---
+        {
+          id: 'banner-storefront',
+          category: 'banners',
+          format: 'wide',
+          title: 'Apex Festive Storefront Fascia',
+          industry: 'Retail Fashion',
+          specTag: '6×3 ft Flex • CMYK 300 DPI',
+          dimensions: '6 × 3 ft (72 × 36 in)',
+          colorProfile: 'CMYK 300 DPI (With Bleed)',
+          formats: 'Press-Ready PDF, TIFF, CDR',
+          description: 'High-visibility outdoor retail banner engineered with bold typographic hierarchy and high-contrast color blocking for maximum street readability.',
+          renderVisual: () => `
+            <div class="w-full aspect-[16/9] bg-gradient-to-br from-[#1C1C1C] via-[#111111] to-[#261814] p-5 sm:p-7 flex flex-col justify-between text-white relative overflow-hidden">
+              <div class="absolute right-0 top-0 bottom-0 w-1/3 bg-vermilion/15 skew-x-[-14deg] translate-x-6"></div>
+              <div class="flex items-center justify-between z-10">
+                <span class="text-[10px] font-bold tracking-[0.22em] uppercase text-vermilion">Apex Menswear • New Delhi</span>
+                <span class="text-[10px] text-neutral-400">FESTIVE EDIT 2026</span>
+              </div>
+              <div class="z-10 my-auto">
+                <div class="font-heading font-extrabold text-2xl sm:text-3xl leading-tight">TAILORED FOR<br/>THE SEASON.</div>
+                <div class="text-xs text-neutral-300 mt-1.5">Bespoke Suits • Linen Shirts • Wedding Sherwanis</div>
+              </div>
+              <div class="flex items-center justify-between z-10 pt-2 border-t border-white/10">
+                <span class="px-3 py-1 rounded bg-vermilion text-white text-xs font-bold">UP TO 30% OFF</span>
+                <span class="text-[11px] text-neutral-300">South Extension Part II</span>
+              </div>
+            </div>`
+        },
+        {
+          id: 'banner-standee',
+          category: 'banners',
+          format: 'standee',
+          title: 'Aura Spa Roll-Up Standee',
+          industry: 'Wellness & Beauty',
+          specTag: '6×2.5 ft Standee • Matte Vinyl',
+          dimensions: '6 × 2.5 ft (72 × 30 in)',
+          colorProfile: 'CMYK 300 DPI',
+          formats: 'Print-Ready PDF, TIFF',
+          description: 'Vertical roll-up standee staged in a clean studio frame, balancing serene editorial whitespace with an eye-level promotional offer.',
+          renderVisual: () => `
+            <div class="w-full aspect-[16/9] bg-surface flex items-center justify-center p-4">
+              <!-- Roll-up Standee Frame -->
+              <div class="h-full aspect-[2/3] bg-white rounded-lg shadow-lg border border-black/10 p-3 flex flex-col justify-between text-center relative">
+                <div class="text-[8px] font-bold tracking-widest uppercase text-vermilion">Aura Wellness</div>
+                <div class="my-auto space-y-1.5">
+                  <div class="w-8 h-8 mx-auto rounded-full bg-charcoal flex items-center justify-center">
+                    <div class="w-3 h-3 rounded-full bg-vermilion"></div>
+                  </div>
+                  <div class="font-heading font-extrabold text-xs text-charcoal leading-tight">RESET YOUR<br/>RHYTHM</div>
+                  <div class="text-[8px] text-neutral-500">Aromatherapy &amp; Organic Facials</div>
+                </div>
+                <div class="bg-charcoal text-white rounded py-1 text-[8px] font-bold">BOOK FIRST VISIT • ₹999</div>
+                <div class="w-full h-1.5 bg-neutral-300 rounded-b -mb-3 mt-1"></div>
+              </div>
+            </div>`
+        },
+
+        // --- PRODUCT CATALOGUES (4:3 Open-Spread Flat-Lay Cards) ---
+        {
+          id: 'cat-hardware',
+          category: 'catalogues',
+          title: 'Kroma Architectural Hardware',
+          industry: 'Interior Fittings',
+          specTag: '16 Pages • A4 Matte Art Paper',
+          dimensions: 'A4 (210 × 297 mm)',
+          colorProfile: 'CMYK 300 DPI + Digital RGB',
+          formats: 'Press-Ready PDF + WhatsApp PDF',
+          description: 'Clean 16-page wholesale product catalogue featuring SKU codes, finish swatches, and structured pricing tables for dealers and architects.',
+          renderVisual: () => `
+            <div class="w-full aspect-[4/3] bg-surface p-4 sm:p-5 flex items-center justify-center">
+              <div class="w-full h-full grid grid-cols-2 gap-1.5 bg-neutral-300/70 p-2 rounded-xl shadow-md">
+                <!-- Front Cover -->
+                <div class="bg-charcoal rounded-lg p-4 flex flex-col justify-between text-white">
+                  <div class="text-[9px] font-bold tracking-widest uppercase text-vermilion">Kroma Fittings</div>
+                  <div>
+                    <div class="font-heading font-extrabold text-base sm:text-lg leading-tight">Architectural<br/>Hardware<br/>2026</div>
+                    <div class="w-8 h-1 bg-vermilion mt-2.5"></div>
+                  </div>
+                  <div class="text-[9px] text-neutral-400">16 Pages • Dealer Edition</div>
+                </div>
+                <!-- Open Interior Grid -->
+                <div class="bg-white rounded-lg p-3.5 flex flex-col justify-between">
+                  <div class="flex justify-between items-center border-b border-black/10 pb-1.5">
+                    <span class="text-[9px] font-bold uppercase text-charcoal">Mortise Handles</span>
+                    <span class="text-[8px] text-neutral-400">P. 04</span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 my-2 flex-1">
+                    <div class="bg-surface rounded p-2 flex flex-col justify-between">
+                      <div class="h-6 rounded bg-neutral-300 mb-1"></div>
+                      <div class="text-[8px] font-bold text-charcoal">KR-101 Matte</div>
+                      <div class="text-[8px] font-bold text-vermilion">₹1,250</div>
+                    </div>
+                    <div class="bg-surface rounded p-2 flex flex-col justify-between">
+                      <div class="h-6 rounded bg-neutral-300 mb-1"></div>
+                      <div class="text-[8px] font-bold text-charcoal">KR-104 Brass</div>
+                      <div class="text-[8px] font-bold text-vermilion">₹1,680</div>
+                    </div>
+                    <div class="bg-surface rounded p-2 flex flex-col justify-between">
+                      <div class="h-6 rounded bg-neutral-300 mb-1"></div>
+                      <div class="text-[8px] font-bold text-charcoal">KR-108 Satin</div>
+                      <div class="text-[8px] font-bold text-vermilion">₹1,420</div>
+                    </div>
+                    <div class="bg-surface rounded p-2 flex flex-col justify-between">
+                      <div class="h-6 rounded bg-neutral-300 mb-1"></div>
+                      <div class="text-[8px] font-bold text-charcoal">KR-112 Onyx</div>
+                      <div class="text-[8px] font-bold text-vermilion">₹1,890</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>`
+        },
+        {
+          id: 'cat-lookbook',
+          category: 'catalogues',
+          title: 'Veda Home Textiles Lookbook',
+          industry: 'Home Decor & Linen',
+          specTag: '24 Pages • Square Lookbook',
+          dimensions: '8 × 8 in Square Trim',
+          colorProfile: 'CMYK 300 DPI + Digital RGB',
+          formats: 'Press-Ready PDF + WhatsApp PDF',
+          description: 'Editorial square-format product lookbook combining warm typography, fabric swatches, and clean wholesale ordering specs.',
+          renderVisual: () => `
+            <div class="w-full aspect-[4/3] bg-surface p-4 sm:p-5 flex items-center justify-center">
+              <div class="w-full h-full grid grid-cols-2 gap-1.5 bg-neutral-300/70 p-2 rounded-xl shadow-md">
+                <!-- Cover -->
+                <div class="bg-[#231F1D] rounded-lg p-4 flex flex-col justify-between text-white">
+                  <div class="text-[9px] font-bold tracking-widest uppercase text-vermilion">Veda Living</div>
+                  <div>
+                    <div class="font-heading font-extrabold text-base sm:text-lg leading-tight">Handloom<br/>Linen<br/>Lookbook</div>
+                    <div class="text-[9px] text-neutral-300 mt-1.5">Cushions • Throws • Drapes</div>
+                  </div>
+                  <div class="text-[9px] text-neutral-400">24 Pages • Export Catalogue</div>
+                </div>
+                <!-- Interior Spread -->
+                <div class="bg-white rounded-lg p-3.5 flex flex-col justify-between">
+                  <div class="flex justify-between items-center border-b border-black/10 pb-1.5">
+                    <span class="text-[9px] font-bold uppercase text-charcoal">Earth Weave Series</span>
+                    <span class="text-[8px] text-neutral-400">P. 12</span>
+                  </div>
+                  <div class="space-y-2 my-2 flex-1 flex flex-col justify-center">
+                    <div class="flex items-center gap-2 bg-surface p-2 rounded">
+                      <div class="w-8 h-8 rounded bg-[#D94E28]/80 shrink-0"></div>
+                      <div>
+                        <div class="text-[9px] font-bold text-charcoal">Terracotta Throw</div>
+                        <div class="text-[8px] text-neutral-500">100% Cotton • 150×220 cm</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 bg-surface p-2 rounded">
+                      <div class="w-8 h-8 rounded bg-neutral-700 shrink-0"></div>
+                      <div>
+                        <div class="text-[9px] font-bold text-charcoal">Charcoal Cushion Set</div>
+                        <div class="text-[8px] text-neutral-500">Slub Linen • 45×45 cm</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="text-[8px] font-semibold text-vermilion">Custom Sizing Available →</div>
+                </div>
+              </div>
+            </div>`
+        }
+      ];
+
+      // ---------- State ----------
+      let studioInfo = loadStudioInfo();
+      let customProjects = loadCustomProjects();
+      let activeFilter = 'all';
+      let selectedQuoteServices = new Set(['Logo']);
+
+      function loadStudioInfo() {
+        try {
+          const saved = localStorage.getItem(STORAGE_INFO_KEY);
+          return saved ? { ...DEFAULT_INFO, ...JSON.parse(saved) } : { ...DEFAULT_INFO };
+        } catch {
+          return { ...DEFAULT_INFO };
+        }
+      }
+
+      function loadCustomProjects() {
+        try {
+          const saved = localStorage.getItem(STORAGE_PROJECTS_KEY);
+          return saved ? JSON.parse(saved) : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function saveCustomProjects() {
+        try {
+          localStorage.setItem(STORAGE_PROJECTS_KEY, JSON.stringify(customProjects));
+        } catch (err) {
+          showToast('Storage full. Try a smaller image file.');
+        }
+      }
+
+      function cleanPhoneForWa(phone) {
+        return (phone || '').replace(/[^0-9]/g, '');
+      }
+
+      function buildWhatsappUrl(message) {
+        const num = cleanPhoneForWa(studioInfo.whatsapp) || '918178003128';
+        return `https://wa.me/${num}?text=${encodeURIComponent(message)}`;
+      }
+
+      // ---------- Sync Studio Info Across Page ----------
+      function applyStudioInfo() {
+        document.getElementById('navBrandName').textContent = studioInfo.brandName;
+        document.getElementById('footerCopyrightBrand').textContent = studioInfo.brandName;
+        document.getElementById('heroCityBadge').textContent = studioInfo.city.split(',')[0].toUpperCase();
+        document.getElementById('footerCity').textContent = studioInfo.city;
+
+        const phone1El = document.getElementById('footerPhone1');
+        phone1El.textContent = studioInfo.whatsapp;
+        phone1El.href = `tel:${studioInfo.whatsapp.replace(/\s+/g, '')}`;
+
+        const emailEl = document.getElementById('footerEmail');
+        emailEl.textContent = studioInfo.email;
+        emailEl.href = `mailto:${studioInfo.email}`;
+
+        const navWa = document.getElementById('navWhatsappBtn');
+        navWa.href = buildWhatsappUrl(`Hi ${studioInfo.brandName}, I'd like to request a quote for a graphic/print design project.`);
+      }
+
+      // ---------- Toast Helper (No alert()) ----------
+      let toastTimer;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toastMsg').textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 2800);
+      }
+
+      // ---------- Render Portfolio Grid ----------
+      function getAllProjects() {
+        const mappedCustom = customProjects.map(p => ({
+          ...p,
+          isCustom: true,
+          dimensions: p.specTag,
+          colorProfile: 'CMYK / RGB',
+          formats: 'Print-Ready & Digital',
+          description: `Custom portfolio showcase added for ${p.industry}.`,
+          renderVisual: () => `<img src="${p.imageData}" alt="${p.title}" class="w-full h-full object-contain max-h-[340px]" />`
+        }));
+        return [...mappedCustom, ...BUILTIN_PROJECTS];
+      }
+
+      function renderPortfolio() {
+        const container = document.getElementById('portfolioContainer');
+        const all = getAllProjects();
+        container.innerHTML = '';
+
+        const sections = [
+          { key: 'logos', label: 'Logos & Brand Marks', sub: '1:1 Square Grid • Vector Masters' },
+          { key: 'banners', label: 'Print Banners & Standees', sub: '16:9 Wide & Roll-Up Mockups • 300 DPI CMYK' },
+          { key: 'catalogues', label: 'Product Catalogues', sub: '4:3 Open-Spread Cards • Press & Digital PDF' }
+        ];
+
+        const visibleSections = activeFilter === 'all'
+          ? sections
+          : sections.filter(s => s.key === activeFilter);
+
+        visibleSections.forEach(sec => {
+          const items = all.filter(p => p.category === sec.key);
+          if (!items.length) return;
+
+          const wrapper = document.createElement('div');
+          wrapper.innerHTML = `
+            <div class="flex items-baseline justify-between mb-5">
+              <h3 class="font-heading font-bold text-xl text-charcoal">${sec.label}</h3>
+              <span class="text-xs font-medium text-neutral-500 hidden sm:inline">${sec.sub}</span>
+            </div>
+          `;
+
+          const grid = document.createElement('div');
+          if (sec.key === 'logos') {
+            grid.className = 'grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6';
+          } else {
+            grid.className = 'grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8';
+          }
+
+          items.forEach(item => {
+            const card = document.createElement('article');
+            card.className = 'portfolio-card group cursor-pointer rounded-2xl overflow-hidden border border-black/8 bg-white shadow-sm flex flex-col';
+            card.addEventListener('click', () => openLightbox(item));
+
+            if (sec.key === 'logos') {
+              const tileBg = item.theme === 'dark' ? 'bg-[#161616]' : 'bg-[#F2F2EF]';
+              card.innerHTML = `
+                <div class="relative aspect-square ${tileBg} flex items-center justify-center p-8 sm:p-10 overflow-hidden">
+                  <div class="transition-transform duration-300 group-hover:scale-105 flex items-center justify-center w-full h-full">
+                    ${item.renderVisual()}
+                  </div>
+                  <div class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-black/80 via-black/50 to-transparent opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity flex items-end justify-between text-white">
+                    <div>
+                      <div class="font-heading font-bold text-xs sm:text-sm leading-tight">${item.title}</div>
+                      <div class="text-[10px] text-neutral-300">${item.industry}</div>
+                    </div>
+                    <span class="text-[10px] font-semibold uppercase tracking-wider text-vermilion bg-white px-2 py-0.5 rounded">View</span>
+                  </div>
+                </div>
+              `;
+            } else {
+              card.innerHTML = `
+                <div class="relative overflow-hidden">
+                  ${item.renderVisual()}
+                  <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-charcoal/85 backdrop-blur-sm text-white text-[10px] font-semibold tracking-wide">
+                    ${item.specTag}
+                  </span>
+                </div>
+                <div class="p-4 sm:p-5 flex items-center justify-between gap-3 bg-white">
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-charcoal group-hover:text-vermilion transition-colors">${item.title}</h4>
+                    <p class="text-xs text-neutral-500 mt-0.5">${item.industry}</p>
+                  </div>
+                  <span class="shrink-0 text-xs font-semibold text-charcoal group-hover:translate-x-0.5 transition-transform">
+                    Inspect →
+                  </span>
+                </div>
+              `;
+            }
+
+            grid.appendChild(card);
+          });
+
+          wrapper.appendChild(grid);
+          container.appendChild(wrapper);
+        });
+      }
+
+      // ---------- Lightbox Modal ----------
+      let currentLightboxItem = null;
+      function openLightbox(item) {
+        currentLightboxItem = item;
+        const catLabels = { logos: 'Logo Identity', banners: 'Print Banner / Standee', catalogues: 'Product Catalogue' };
+        document.getElementById('lbCategory').textContent = catLabels[item.category] || item.category;
+        document.getElementById('lbTitle').textContent = item.title;
+        document.getElementById('lbIndustry').textContent = item.industry;
+        document.getElementById('lbDimensions').textContent = item.dimensions;
+        document.getElementById('lbColor').textContent = item.colorProfile;
+        document.getElementById('lbFormats').textContent = item.formats;
+        document.getElementById('lbDescription').textContent = item.description;
+
+        const visualEl = document.getElementById('lbVisual');
+        if (item.category === 'logos') {
+          visualEl.className = `rounded-xl overflow-hidden border border-black/8 flex items-center justify-center p-10 min-h-[240px] ${item.theme === 'dark' ? 'bg-[#161616]' : 'bg-[#F2F2EF]'}`;
+        } else {
+          visualEl.className = 'rounded-xl overflow-hidden bg-surface border border-black/8 flex items-center justify-center';
+        }
+        visualEl.innerHTML = item.renderVisual();
+
+        const waMsg = `Hi ${studioInfo.brandName}, I saw "${item.title}" (${catLabels[item.category]}) on your portfolio and would like to request a similar design.`;
+        document.getElementById('lbWhatsappBtn').href = buildWhatsappUrl(waMsg);
+
+        const delBtn = document.getElementById('lbDeleteBtn');
+        if (item.isCustom) {
+          delBtn.classList.remove('hidden');
+        } else {
+          delBtn.classList.add('hidden');
+        }
+
+        document.getElementById('lightboxModal').classList.remove('hidden');
+      }
+
+      function closeLightbox() {
+        document.getElementById('lightboxModal').classList.add('hidden');
+        currentLightboxItem = null;
+      }
+
+      // ---------- Event Listeners ----------
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Filter Tabs
+      document.querySelectorAll('.filter-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll('.filter-tab').forEach(b => {
+            b.classList.remove('bg-charcoal', 'text-white');
+            b.classList.add('bg-surface', 'text-neutral-700');
+          });
+          btn.classList.remove('bg-surface', 'text-neutral-700');
+          btn.classList.add('bg-charcoal', 'text-white');
+          renderPortfolio();
+        });
+      });
+
+      // Lightbox Close & Delete
+      document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+      document.getElementById('lightboxModal').addEventListener('click', (e) => {
+        if (e.target.id === 'lightboxModal') closeLightbox();
+      });
+      document.getElementById('lbDeleteBtn').addEventListener('click', () => {
+        if (!currentLightboxItem || !currentLightboxItem.isCustom) return;
+        customProjects = customProjects.filter(p => p.id !== currentLightboxItem.id);
+        saveCustomProjects();
+        closeLightbox();
+        renderPortfolio();
+        showToast('Custom project removed.');
+      });
+
+      // Edit Studio Info Modal
+      const editModal = document.getElementById('editInfoModal');
+      function openEditModal() {
+        document.getElementById('inputBrandName').value = studioInfo.brandName;
+        document.getElementById('inputWhatsapp').value = studioInfo.whatsapp;
+        document.getElementById('inputEmail').value = studioInfo.email;
+        document.getElementById('inputCity').value = studioInfo.city;
+        editModal.classList.remove('hidden');
+        mobileMenu.classList.add('hidden');
+      }
+      document.getElementById('openEditInfoBtn').addEventListener('click', openEditModal);
+      document.getElementById('mobileEditInfoBtn').addEventListener('click', openEditModal);
+      document.getElementById('closeEditInfoBtn').addEventListener('click', () => editModal.classList.add('hidden'));
+      editModal.addEventListener('click', (e) => { if (e.target === editModal) editModal.classList.add('hidden'); });
+
+      document.getElementById('editInfoForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        studioInfo = {
+          ...studioInfo,
+          brandName: document.getElementById('inputBrandName').value.trim() || DEFAULT_INFO.brandName,
+          whatsapp: document.getElementById('inputWhatsapp').value.trim() || DEFAULT_INFO.whatsapp,
+          email: document.getElementById('inputEmail').value.trim() || DEFAULT_INFO.email,
+          city: document.getElementById('inputCity').value.trim() || DEFAULT_INFO.city,
+        };
+        localStorage.setItem(STORAGE_INFO_KEY, JSON.stringify(studioInfo));
+        applyStudioInfo();
+        editModal.classList.add('hidden');
+        showToast('Studio info updated!');
+      });
+
+      document.getElementById('resetInfoBtn').addEventListener('click', () => {
+        studioInfo = { ...DEFAULT_INFO };
+        localStorage.removeItem(STORAGE_INFO_KEY);
+        applyStudioInfo();
+        editModal.classList.add('hidden');
+        showToast('Reset to default studio info.');
+      });
+
+      // Add Custom Project Modal
+      const addModal = document.getElementById('addProjectModal');
+      document.getElementById('openAddProjectBtn').addEventListener('click', () => addModal.classList.remove('hidden'));
+      document.getElementById('closeAddProjectBtn').addEventListener('click', () => addModal.classList.add('hidden'));
+      addModal.addEventListener('click', (e) => { if (e.target === addModal) addModal.classList.add('hidden'); });
+
+      document.getElementById('addProjectForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const fileInput = document.getElementById('projImage');
+        const file = fileInput.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          const newProj = {
+            id: 'custom-' + Date.now(),
+            title: document.getElementById('projTitle').value.trim(),
+            category: document.getElementById('projCategory').value,
+            industry: document.getElementById('projIndustry').value.trim(),
+            specTag: document.getElementById('projSpec').value.trim(),
+            theme: 'light',
+            imageData: evt.target.result,
+          };
+          customProjects.unshift(newProj);
+          saveCustomProjects();
+          renderPortfolio();
+          e.target.reset();
+          addModal.classList.add('hidden');
+          showToast('Project added to portfolio!');
+        };
+        reader.readAsDataURL(file);
+      });
+
+      // Quick Quote Builder Pills
+      document.querySelectorAll('.quote-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          const service = pill.dataset.service;
+          if (selectedQuoteServices.has(service)) {
+            selectedQuoteServices.delete(service);
+            pill.classList.remove('border-vermilion', 'bg-vermilion', 'text-white');
+            pill.classList.add('border-white/15', 'bg-white/5', 'text-neutral-200');
+          } else {
+            selectedQuoteServices.add(service);
+            pill.classList.remove('border-white/15', 'bg-white/5', 'text-neutral-200');
+            pill.classList.add('border-vermilion', 'bg-vermilion', 'text-white');
+          }
+        });
+      });
+
+      function composeQuoteText() {
+        const services = selectedQuoteServices.size
+          ? Array.from(selectedQuoteServices).join(', ')
+          : 'Graphic & Print Design';
+        const note = document.getElementById('quoteNote').value.trim();
+        let text = `Hi ${studioInfo.brandName}, I'd like a quote for: ${services}.`;
+        if (note) text += `\nDetails: ${note}`;
+        return text;
+      }
+
+      document.getElementById('sendWhatsappQuoteBtn').addEventListener('click', () => {
+        const url = buildWhatsappUrl(composeQuoteText());
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      document.getElementById('copyInquiryBtn').addEventListener('click', () => {
+        const text = composeQuoteText();
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast('Inquiry copied to clipboard!');
+        } catch {
+          showToast('Unable to copy automatically.');
+        }
+        document.body.removeChild(textarea);
+      });
+
+      // ---------- Initialize ----------
+      applyStudioInfo();
+      renderPortfolio();
+    })();
+  </script>
+</body>
+</html>
